@@ -10,10 +10,9 @@ export const profile = {
   phone: "+91 98765 43210",
   location: "India",
   social: {
-    github: "https://github.com/ritesh",
-    linkedin: "https://linkedin.com/in/ritesh",
-    twitter: "https://twitter.com/ritesh",
-    instagram: "https://instagram.com/ritesh",
+    github: "https://github.com/riteshsharma08",
+    linkedin: "https://www.linkedin.com/in/ritesh-sharma-2025523a1/",
+    instagram: "https://www.instagram.com/its_ritesharma/",
   },
   about: {
     heading: "I'm passionate about creating digital solutions",
